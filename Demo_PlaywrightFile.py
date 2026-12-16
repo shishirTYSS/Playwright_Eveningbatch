@@ -6,3 +6,4 @@ with sync_playwright() as p:
     context=browser.new_context(no_viewport=True)
     page=context.new_page()
     page.goto("https://demoapps.qspiders.com/")
+    print("Hello This is a new playwright repository")
